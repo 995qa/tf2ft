@@ -472,7 +472,6 @@ static const char *s_aGameTypeNames[] =
 	"#Gametype_RobotDestruction",
 	"#GameType_Passtime",
 	"#GameType_PlayerDestruction",
-	"#GameType_BattleRoyale",
 };
 COMPILE_TIME_ASSERT( TF_GAMETYPE_COUNT == ARRAYSIZE( s_aGameTypeNames ) );
 
@@ -491,8 +490,7 @@ static const char *s_aEnumGameTypeName[] =
 	"TF_GAMETYPE_MVM",
 	"TF_GAMETYPE_RD",
 	"TF_GAMETYPE_PASSTIME",
-	"TF_GAMETYPE_PD",
-	"TF_GAMETYPE_BR",
+	"TF_GAMETYPE_PD"
 };
 COMPILE_TIME_ASSERT( TF_GAMETYPE_COUNT == ARRAYSIZE( s_aEnumGameTypeName ) );
 
@@ -917,6 +915,8 @@ const char *g_szSpecialDamageNames[] =
 	"TF_DMG_CUSTOM_AXTINGUISHER_BOOSTED",
 	"TF_DMG_CUSTOM_KRAMPUS_MELEE",
 	"TF_DMG_CUSTOM_KRAMPUS_RANGED",
+	"TF_DMG_CUSTOM_TAUNTATK_TRICKSHOT",
+	"TF_DMG_CUSTOM_NUTCRACKER",
 };
 COMPILE_TIME_ASSERT( ARRAYSIZE( g_szSpecialDamageNames ) == TF_DMG_CUSTOM_END );
 
@@ -1055,6 +1055,7 @@ static const char* taunt_attack_name[] =
 	"TAUNTATK_ALLCLASS_GUITAR_RIFF",
 	"TAUNTATK_MEDIC_HEROIC_TAUNT",
 	"TAUNTATK_PYRO_GASBLAST",
+	"TAUNTATK_ENGINEER_TRICKSHOT",
 
 	//
 	// INSERT NEW ITEMS HERE TO AVOID BREAKING DEMOS
